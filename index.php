@@ -12,6 +12,7 @@
 
 	<header>
 		<a class="logo" href="#home">SP Learning Platform</a>
+		
 		<nav>
 			<ul class="nav-bar">
 				<li class="nav-item"><a href="#home">Home</a></li>
