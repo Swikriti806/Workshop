@@ -156,18 +156,30 @@ header {
 	background-color: var(--soft);
 }
 
+<<<<<<< HEAD
 .card-grid {
+=======
+#courses {
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 	display: grid;
 	grid-template-columns: repeat(3, 1fr);
 	gap: 20px;
 }
 
+<<<<<<< HEAD
 .card-grid h2 {
+=======
+#courses h2 {
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 	grid-column: 1 / -1;
 	margin: 0;
 }
 
+<<<<<<< HEAD
 .card-grid .intro {
+=======
+#courses .intro {
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 	grid-column: 1 / -1;
 	margin: 0;
 }
@@ -336,7 +348,11 @@ footer a {
 		grid-template-columns: 1fr;
 	}
 
+<<<<<<< HEAD
 	.card-grid {
+=======
+	#courses {
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 		grid-template-columns: repeat(2, 1fr);
 	}
 
@@ -370,13 +386,18 @@ footer a {
 		font-size: 1.8rem;
 	}
 
+<<<<<<< HEAD
 	.card-grid {
+=======
+	#courses {
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 		grid-template-columns: 1fr;
 	}
 
 	footer {
 		grid-template-columns: 1fr;
 	}
+<<<<<<< HEAD
 }
 
 .glance-list {
@@ -391,3 +412,6 @@ footer a {
 	color: var(--plum);
 	margin: 0;
 }
+=======
+}
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php
 require_once 'functions.php';
 
@@ -37,6 +38,8 @@ $courseSummaries = getCourseSummaries($featuredCourses);
 $totalWeeks = getTotalWeeks($featuredCourses);
 ?>
 
+=======
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -47,9 +50,17 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 </head>
 <body>
 
+<<<<<<< HEAD
 	<header>
 		<a class="logo" href="#home">SP Learning Platform</a>
 
+=======
+	<?require_once "data.php"?>
+
+	<header>
+		<a class="logo" href="#home">SP Learning Platform</a>
+		
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 		<nav>
 			<ul class="nav-bar">
 				<li class="nav-item"><a href="#home">Home</a></li>
@@ -90,6 +101,7 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 				</ul>
 			</section>
 
+<<<<<<< HEAD
 			<!-- All courses -->
 			<section id="courses" class="card-grid">
 				<h2>Courses to Browse</h2>
@@ -141,6 +153,23 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 
 				<!-- Task 3.3: array_reduce via getTotalWeeks() -->
 				<p class="total">Total study time: <?= formatDuration($totalWeeks) ?></p>
+=======
+			<section id="courses">
+				<h2>Courses to Browse</h2>
+				<p class="intro">Start with one of these courses. Each one has notes and exercises.</p>
+
+				<? foreach ($courses as $course):?>
+				<article>
+					<img src='<?=$course ["image"] ?>' alt='<?=$course["altText"]?>'
+					/>
+					<span class="tag">Programming</span>
+					<h3><?=$course["title"]?></h3>
+					<p><?=$course["description"]?></p>
+					<p class="meta"><span>Level: Beginner</span><span>Length: 6 weeks</span></p>
+					<a class="card-link" href="#">View course</a>
+				</article>
+				<?endforeach;?>
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
 			</section>
 
 			<section id="videos">
@@ -231,6 +260,12 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 
 		<p class="copyright">2026 SP Learning Platform.</p>
 	</footer>
+<<<<<<< HEAD
 
 </body>
 </html>
+=======
+?>
+</body>
+</html>
+>>>>>>> 42322e188292a85b766d9212a98e80a122ee2b21
